@@ -14,6 +14,9 @@ on:
       - 'scripts/validate_skills.py'
       - '.github/workflows/validate-skills.yml'
 
+permissions:
+  contents: read
+
 jobs:
   validate:
     name: Validate SKILL.md frontmatter
