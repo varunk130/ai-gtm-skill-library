@@ -4,3 +4,5 @@ updates:
     directory: /
     schedule:
       interval: monthly
+    # 0 turns off routine version-update PRs. It does not affect security updates.
+    open-pull-requests-limit: 0
