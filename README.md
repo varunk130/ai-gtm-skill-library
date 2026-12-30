@@ -349,7 +349,7 @@ Part of a portfolio of AI agent and skill libraries for product, GTM, and decisi
 
 **Go-to-market**
 
-- [ai-marketing-claude-skills](https://github.com/varunk130/ai-marketing-claude-skills) — 13 marketing-ops skills with scoring algorithms and statistical frameworks
+- [ai-marketing-claude-skills](https://github.com/varunk130/ai-marketing-claude-skills) — 8 marketing-ops skills with scoring algorithms and statistical frameworks
 - [ai-ecosystem-partnerships](https://github.com/varunk130/ai-ecosystem-partnerships) — 27 partnership skills from strategy to renewal, and a live demo of one partner deal from first need to renewal
 
 **UX & design**
