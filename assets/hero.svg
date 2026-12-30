@@ -1,4 +1,4 @@
-<svg viewBox="0 0 1280 560" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="AI GTM Skill Library. 31 opinionated GTM skills across 8 lifecycle phases.">
+<svg viewBox="0 0 1280 560" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="AI GTM Skill Library. 37 opinionated GTM skills across 7 lifecycle phases.">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#0a0e1a"/>
@@ -54,7 +54,7 @@
   <text x="80" y="158" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="56" font-weight="800" fill="url(#title)" letter-spacing="-1.8">AI GTM Skill Library</text>
 
   <text x="80" y="198" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="20" font-weight="500" fill="#dde4f5">
-    <tspan fill="#ffffff" font-weight="700">31 opinionated GTM skills</tspan> across <tspan fill="#ffffff" font-weight="700">8 lifecycle phases</tspan>.
+    <tspan fill="#ffffff" font-weight="700">37 opinionated GTM skills</tspan> across <tspan fill="#ffffff" font-weight="700">7 lifecycle phases</tspan>.
   </text>
 
   <text x="80" y="228" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="15" font-weight="500" fill="#e6ecf8">
